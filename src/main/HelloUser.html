@@ -41,10 +41,19 @@
          *      For instance,   "Reva" + "ture"     will result in the String "Revature"
          */
 
-         // CODE HERE
-         
-
-         /* OPTIONAL PRACTICE: If you want more practice later, try taking multiple inputs from a user. For example,
+        // CODE HERE
+        var button = document.getElementById("submit");
+        
+        button.addEventListener("click", ouptutHelloUser);
+        
+        function ouptutHelloUser()
+        {
+            var element = document.getElementById("input"); 
+            var userInput = element.value;
+            var output = document.getElementById("text");
+            output.innerText = "Hello, " + userInput;
+        }
+        /* OPTIONAL PRACTICE: If you want more practice later, try taking multiple inputs from a user. For example,
             try taking a first and last name as input from the user. */
     </script>
 
